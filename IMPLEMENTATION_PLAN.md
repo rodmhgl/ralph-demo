@@ -6,7 +6,7 @@
 ## Tasks
 
 ### Task 1 — Project Scaffolding & Types
-- **Status:** pending
+- **Status:** done ✅
 - **Files:** `package.json`, `tsconfig.json`, `vitest.config.ts`, `src/types.ts`, `src/store.ts`
 - **Description:** Initialize the Node.js project with TypeScript, Vitest, and Express dependencies. Define the `User` interface and implement the in-memory store with `addUser`, `findByEmail`, `findById`, and `clearUsers` functions.
 
