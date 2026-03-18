@@ -11,7 +11,7 @@
 - **Description:** Initialize the Node.js project with TypeScript, Vitest, and Express dependencies. Define the `User` interface and implement the in-memory store with `addUser`, `findByEmail`, `findById`, and `clearUsers` functions.
 
 ### Task 2 — User Registration Endpoint
-- **Status:** pending
+- **Status:** done ✅
 - **Files:** `src/routes/auth.ts`, `src/app.ts`, `src/index.ts`, `tests/register.test.ts`
 - **Description:** Implement `POST /auth/register` — validate email/password, hash password with bcrypt, store user, return 201 with user ID and email. Write tests covering success, duplicate email (409), and missing fields (400).
 
