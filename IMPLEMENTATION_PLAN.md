@@ -16,7 +16,7 @@
 - **Description:** Implement `POST /auth/register` — validate email/password, hash password with bcrypt, store user, return 201 with user ID and email. Write tests covering success, duplicate email (409), and missing fields (400).
 
 ### Task 3 — User Login Endpoint
-- **Status:** pending
+- **Status:** done ✅
 - **Files:** `src/routes/auth.ts` (updated), `tests/login.test.ts`
 - **Description:** Implement `POST /auth/login` — verify credentials against the store, compare password with bcrypt, return a signed JWT on success. Write tests covering success (200), wrong password (401), nonexistent user (401), and missing fields (400).
 
